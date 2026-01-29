@@ -1,0 +1,443 @@
+.standard_pop {
+    min-width: 100px !important;
+}
+
+.reject_pop {
+    // background-color: #F7E9EC !important;
+    color: $lightRed !important;
+    border-radius: 50px !important;
+
+    &:hover {
+        background-color: #F7E9EC !important;
+    }
+}
+
+
+
+.approve_pop {
+    // background-color: #e9f7ed !important;
+    color: #28A745 !important;
+    border-radius: 50px !important;
+
+    &:hover {
+        background-color: #e4f1e7 !important;
+    }
+}
+
+.pending_pop {
+    // background-color: #e9f7ed !important;
+    color: #FFC107 !important;
+    border-radius: 50px !important;
+
+    &:hover {
+        background-color: #f3ecd8 !important;
+    }
+}
+
+.layout_sidebar {
+    .MuiDrawer-docked .MuiDrawer-paper{
+        scrollbar-width: none !important;
+    }
+    .icon_btn {
+        background-color: $white !important;
+
+        &:hover {
+            background-color: $white !important
+        }
+    }
+
+
+    .MuiSvgIcon-root {
+        position: absolute;
+        // left: 19px;
+        // bottom: -50px;
+        right: -6px;
+        top: 60px;
+        background-color: #F7E9EC;
+        border-radius: 10px;
+        transition: 1s ease-in-out;
+        cursor: pointer;
+
+    }
+
+    .open_icon {
+        border-radius: 10px 0px 0px 10px !important;
+    }
+
+    .MuiListItemButton-root {
+        padding-top: 6px !important;
+        padding-bottom: 6px !important;
+        border-radius: 50px !important;
+
+        .MuiTypography-root {
+            font-size: 14px !important;
+            font-weight: 500 !important;
+        }
+
+        &:hover {
+            color: $lightRed !important;
+            background-color: #F7E9EC !important;
+
+            img {
+                filter: brightness(0) saturate(100%) invert(19%) sepia(54%) saturate(4491%) hue-rotate(331deg) brightness(81%) contrast(87%) !important;
+            }
+        }
+    }
+
+    .active {
+        color: $lightRed !important;
+        background-color: #F7E9EC !important;
+
+        img {
+            filter: brightness(0) saturate(100%) invert(19%) sepia(54%) saturate(4491%) hue-rotate(331deg) brightness(81%) contrast(87%) !important;
+        }
+    }
+}
+
+.admin_main {
+    background-color: #fafafa;
+    width: 100%;
+    padding-bottom: 2%;
+
+    .landing-searchbar {
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+
+        img {
+            position: relative;
+            left: -28px;
+            top: -2px;
+        }
+
+
+        .landing-searchfiled {
+            height: 45px;
+            width: 300px;
+            .MuiOutlinedInput-input {
+                padding: 12px 0px 12px 10px !important;
+                height: unset;
+                border: none !important;
+
+                &::placeholder {
+                    font-size: 14px;
+                    color: $placeholder;
+                }
+            }
+
+            .MuiOutlinedInput-notchedOutline {
+                border: none !important;
+            }
+
+            
+
+            @media (max-width:1111px) {
+                width: 230px;
+            }
+
+            @media (max-width:970px) {
+                width: 190px;
+            }
+
+            @media (max-width:1111px) {
+                width: 170px;
+            }
+        }
+    }
+
+    .standard_table {
+        background-color: $white;
+        padding: 1.5% 2.5%;
+        border-radius: 10px;
+
+        .search_panel {
+            background-color: #FAFAFA;
+            border-radius: 50px;
+            padding: 7px 0px 0px 7px;
+            flex-wrap: wrap !important;
+
+            .btn_filter {
+                background-color: $white !important;
+                border-radius: 50px;
+                padding: 2px 17px !important;
+                height: 40px;
+            }
+        }
+
+
+
+        .single_table {
+            .table{
+                .table-body{
+                    .table-cell{
+                        .icon{
+                            &:hover{
+                                     filter: brightness(0) saturate(100%) invert(17%) sepia(94%) saturate(1949%) hue-rotate(325deg) brightness(102%) contrast(95%);
+                   
+                            }
+                        }
+                    }
+                }
+            }
+            .approved {
+                background-color: #28A745 !important;
+                color: $white;
+                border-radius: 50px;
+                padding: 6px 0px;
+                max-width: 80px;
+                margin: auto;
+            }
+
+            .rejected {
+                background-color: #DC3545 !important;
+                color: $white;
+                border-radius: 50px;
+                padding: 6px 0px;
+                max-width: 80px;
+                margin: auto;
+            }
+
+            .pending {
+                background-color: #FFC107 !important;
+                color: $white;
+                border-radius: 50px;
+                padding: 6px 0px;
+                max-width: 80px;
+                margin: auto;
+            }
+
+            .requested {
+                background-color: #6C757D !important;
+                color: $white;
+                border-radius: 50px;
+                padding: 6px 0px;
+                max-width: 80px;
+                margin: auto;
+            }
+        }
+    }
+
+    .standard_user_detail {
+        background-color: $white;
+        padding: 1.5% 2.5% 0px 2.5%;
+        border-radius: 10px;
+
+        .user_info {
+            align-items: center;
+            flex-wrap: wrap;
+
+            .details {
+                align-items: center;
+                gap: 35px;
+
+
+            }
+
+            .actions {
+
+
+                .progress {
+                    background-color: #6C757D !important;
+                    display: flex;
+                    align-items: center;
+                    padding: 5px 22px;
+                }
+
+                .approved {
+                    background-color: #28A745 !important;
+                    color: $white;
+                }
+
+                .rejected {
+                    background-color: #DC3545 !important;
+                    color: $white;
+                }
+
+                .pending {
+                    background-color: #FFC107 !important;
+                    color: $white;
+                }
+
+                .requested {
+                    background-color: #6C757D !important;
+                    color: $white;
+                }
+
+                .buttons {
+                    gap: 4px;
+
+                    .btn_outlined {
+                        width: 50% !important;
+                    }
+
+                    .btn_standard {
+                        width: 50% !important;
+                    }
+
+                    .approved {
+                        background-color: #28A745 !important;
+                        color: $white;
+                    }
+
+                    .rejected {
+                        background-color: #DC3545 !important;
+                        color: $white;
+                    }
+
+                    .pending {
+                        background-color: #FFC107 !important;
+                        color: $white;
+                    }
+
+                    .requested {
+                        background-color: #6C757D !important;
+                        color: $white;
+                    }
+                }
+
+                .appoinment {
+                    // background-color: #6C757D !important;
+                    display: flex;
+                    gap: 4px;
+                    align-items: center;
+                    padding: 5px 22px;
+                    background-color: #F7E9EC !important;
+                    color: $lightRed !important;
+                    border: 1px solid $lightRed;
+
+                    .text {
+                        margin-top: 1px !important;
+                    }
+
+                    img {
+                        filter: brightness(0) saturate(100%) invert(17%) sepia(94%) saturate(1949%) hue-rotate(325deg) brightness(102%) contrast(95%);
+                    }
+                }
+
+                .delete {
+                    align-items: center;
+                    padding: 4px 20px;
+                }
+            }
+        }
+
+        .MuiTab-root {
+            margin: 6px 25px 0px 10px !important;
+            padding: 0px !important;
+        }
+
+        .MuiTab-root.Mui-selected {
+            color: $lightRed !important;
+            border-color: $lightRed !important;
+        }
+
+        .MuiTabs-indicator {
+            background-color: $lightRed !important;
+
+        }
+
+    }
+
+    .dashboard_bank {
+        .item {
+            background-color: $white;
+            border-radius: 10px;
+            padding: 25px 10px;
+            gap: 10px;
+            flex-wrap: wrap;
+            align-items: center;
+
+            .green {
+                color: #3DD598 !important;
+            }
+
+            .red {
+                color: #F0142F !important;
+            }
+        }
+    }
+
+    .basic_info {
+        .basic_info_left {
+            background-color: $white;
+            padding: 25px 20px;
+            border-radius: 10px;
+
+            .single {
+                gap: 30px;
+                flex-wrap: wrap;
+            }
+        }
+
+        .info {
+            background-color: $white;
+            margin-top: -12px;
+            width: 100px;
+        }
+    }
+
+    .all_donors {
+        .donors_count {
+            background-color: $white;
+            border-radius: 10px;
+            padding: 25px 20px;
+        }
+
+        .approved {
+            background-color: #28A745;
+            color: $white;
+            border-radius: 50px;
+            padding: 6px 0px;
+            max-width: 80px;
+            margin: auto;
+        }
+
+        .rejected {
+            background-color: #DC3545 !important;
+            color: $white;
+            border-radius: 50px;
+            padding: 6px 0px;
+            max-width: 80px;
+            margin: auto;
+        }
+
+        .pending {
+            background-color: #FFC107 !important;
+            color: $white;
+            border-radius: 50px;
+            padding: 6px 0px;
+            max-width: 80px;
+            margin: auto;
+        }
+
+        .requested {
+            background-color: #6C757D !important;
+            color: $white;
+            border-radius: 50px;
+            padding: 6px 0px;
+            max-width: 80px;
+            margin: auto;
+        }
+
+        .item {
+            text-align: center;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+
+            .MuiTypography-root {
+                line-height: 1;
+            }
+
+            .green {
+                color: #3DD598 !important;
+            }
+
+            .red {
+                color: #F0142F !important;
+            }
+        }
+    }
+
+}

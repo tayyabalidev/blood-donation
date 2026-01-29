@@ -1,0 +1,519 @@
+.layout_guest {
+  background-color: $pink;
+  border-radius: 150px 50px 150px 50px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+
+  .navbar_nav {
+    background-color: $white;
+    border-radius: 50px;
+    color: $black;
+    box-shadow: 0px 0px 4px 0px rgba(0, 0, 0, 0.1);
+    position: relative !important;
+
+    .btn_nav {
+      &:hover {
+        background-color: $white;
+        border-radius: 0px;
+        color: $lightRed;
+      }
+    }
+
+    .btn_reg {
+      border-radius: 50px;
+
+      &:hover {
+        background-color: $white;
+        border-radius: 50px;
+      }
+    }
+
+    .active {
+      border-radius: 0px;
+      color: $lightRed;
+
+      &:hover {
+        background-color: $white;
+      }
+    }
+
+    .btn_reg {
+      background-color: $lightRed;
+
+      &:hover {
+        background-color: $lightRed;
+      }
+    }
+  }
+
+  .bank_reg {
+    max-width: 50%;
+    padding: 3% 5%;
+    margin: 0 auto;
+
+    @media (max-width: 900px) {
+      max-width: 80%;
+    }
+
+    @media (max-width: 450px) {
+      max-width: 90%;
+    }
+  }
+}
+
+.donor_main {
+  padding-top: 20px;
+  padding-bottom: 10%;
+  background-image: url("../assets/guest/donorback.svg");
+}
+
+.find_blood_main {
+  padding-top: 20px;
+  padding-bottom: 23%;
+  background-image: url("../assets/guest/patientback.svg");
+}
+
+.bank_main {
+  padding-top: 20px;
+  padding-bottom: 10%;
+  background-image: url("../assets/guest/BloodBankBack.svg");
+}
+
+.MuiModal-root {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow-y: auto;
+}
+
+.modalWindow {
+  margin: auto;
+  border-radius: 10px;
+  border: 0px;
+  padding: 30px;
+  border: none;
+  outline: none;
+}
+
+.addBankModal {
+  background-color: $white;
+  width: 70%;
+  padding: 2.6% 3.5% 3.5% 3.5%;
+  border-radius: 24px;
+  margin: auto;
+
+  .approved {
+    background-color: #28a745 !important;
+    color: $white;
+    border-radius: 50px;
+    padding: 6px 0px;
+    max-width: 120px;
+    margin: auto;
+    text-transform: capitalize;
+  }
+
+  .pending {
+    background-color: #FFC107 !important;
+    color: $white;
+    border-radius: 50px;
+    padding: 6px 0px;
+    max-width: 120px;
+    margin: auto;
+    text-transform: capitalize;
+  }
+
+  .rejected {
+    background-color: #dc3545 !important;
+    color: $white;
+    border-radius: 50px;
+    padding: 6px 0px;
+    max-width: 120px;
+    margin: auto;
+    text-transform: capitalize;
+  }
+
+  .textarea {
+    border-radius: 16px;
+    width: 100%;
+    border-color: #c4c4c4;
+    padding: 10px 0px 15px 10px;
+    font-size: 14px !important;
+    font-family: "Rubik", sans-serif !important;
+    color: $placeholder !important;
+    resize: none;
+
+    &::placeholder {
+      color: #c8cbd8 !important;
+      opacity: 1 !important;
+    }
+  }
+}
+
+.appoinmentModal {
+  background-color: $white;
+  width: 60%;
+  padding: 2.6% 3.5% 3.5% 3.5%;
+  border-radius: 24px;
+  margin: auto;
+
+  .textarea {
+    border-radius: 16px;
+    width: 100%;
+    border-color: #c4c4c4;
+    padding: 10px 0px 15px 10px;
+    font-size: 14px !important;
+    font-family: "Rubik", sans-serif !important;
+    color: $placeholder !important;
+    resize: none;
+
+    &::placeholder {
+      color: #c8cbd8 !important;
+      opacity: 1 !important;
+    }
+  }
+}
+
+.req_blood {
+  margin-top: 32% !important;
+  padding: 4% 5% !important;
+  width: 75%;
+  margin: auto;
+}
+
+.donor_form {
+  margin-top: -10%;
+  padding: 5% 10%;
+  border-radius: 24px;
+
+  .color_apply {
+    color: #7e84a3 !important;
+  }
+
+  .textarea {
+    border-radius: 16px;
+    width: 100%;
+    border-color: #c4c4c4;
+    padding: 10px 0px 15px 10px;
+    font-size: 14px !important;
+    font-family: "Rubik", sans-serif !important;
+    color: $placeholder !important;
+    resize: none;
+
+    &::placeholder {
+      color: #c8cbd8 !important;
+      opacity: 1 !important;
+    }
+  }
+}
+.support_form {
+  margin-top: 2% !important;
+  .form {
+    background-color: $lightGray;
+    border-radius: 24px;
+    padding: 2% 4%;
+  }
+  .info {
+    
+    padding: 2% 3%;
+  }
+}
+
+.donor_form_patient {
+  margin-top: -25% !important;
+  padding: 5% !important;
+
+  .list_banks {
+    padding: 3% 5%;
+    padding-bottom: 0px !important;
+
+    .single_bank {
+      background-color: $white;
+      border-radius: 10px;
+      padding: 1.5% 5%;
+      margin-bottom: 2%;
+      flex-wrap: wrap;
+
+      .btn_req {
+        color: $lightRed !important;
+        background-color: $white !important;
+        border: 1px solid $lightRed;
+        border-radius: 50px;
+        box-shadow: none;
+        padding: 0px 3% !important;
+        height: 42px;
+        margin-top: 7px;
+      }
+    }
+  }
+}
+
+.accordian_donor {
+  padding: 7% 10%;
+
+  .text {
+    color: #667085 !important;
+  }
+}
+
+.available_blood {
+  padding: 10% 0% 5% 0%;
+
+  .bloods {
+    padding-top: 3%;
+
+    .single_blood {
+      cursor: pointer;
+      background-image: url("../assets/guest/blood.svg");
+      background-size: cover;
+      padding: 20.1% 0%;
+      transition: 0.2s;
+      color: $redDark !important;
+
+      &:hover {
+        background-image: url("../assets/guest/blood_hover.svg");
+        color: $lightRed !important;
+        transition: 0.2s;
+      }
+    }
+  }
+}
+
+.years {
+  background-color: $lightRed !important;
+  color: $white;
+  border-radius: 50px 100px 50px 100px;
+  width: 87%;
+  padding: 3% 1% 3% 5.2%;
+  margin-top: -10%;
+
+  .short_text {
+    width: 75%;
+  }
+
+  .btn_donate {
+    background-color: $white !important;
+    color: $lightRed !important;
+    border-radius: 50px 30px 50px 50px;
+    padding: 3px 3px 3px 15px !important;
+
+    .icon {
+      background-color: $lightRed;
+      border-radius: 50px 30px 50px 50px;
+      height: 35px;
+      width: 35px;
+
+      img {
+        height: 19px;
+      }
+    }
+  }
+}
+
+.about {
+  .story {
+    border-radius: 35px 70px 35px 70px;
+    margin-bottom: 20px;
+    padding: 20px 30px 30px 30px;
+    transition: 0.1s;
+    background-image: url("../assets/guest/story.svg");
+
+    &:hover {
+      color: $white !important;
+      transition: 0.1s;
+      background-image: url("../assets/guest/storybg.svg");
+
+      .head {
+        color: $white !important;
+        transition: 0.1s;
+      }
+    }
+  }
+}
+
+.process {
+  background-image: url("../assets/guest/process.svg");
+  height: auto;
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-size: cover;
+  padding-bottom: 20px;
+
+  .box_2 {
+    .item {
+      align-items: self-start;
+      gap: 5px;
+    }
+
+    img {
+      margin-right: 5px;
+    }
+  }
+}
+
+.testimonial {
+  background-color: $redDark;
+  padding-top: 8%;
+  padding-bottom: 20%;
+  .slick-prev,
+  .slick-next {
+    display: none !important;
+  }
+
+  
+
+  .main-box {
+    border-radius: 20px 20px 20px 0px;
+    padding: 20px;
+    position: relative;
+    background: white;
+  }
+
+  .user {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 15px;
+    justify-content: center;
+
+    .role {
+      height: 18px;
+    }
+  }
+
+  .main-box::before {
+    content: "";
+    position: absolute !important;
+    top: 100% !important;
+    left: 0% !important;
+    border-right: 60px solid $redDark !important;
+    border-top: 45px solid transparent !important;
+    background: white !important;
+  }
+}
+
+.available {
+  margin-top: -10%;
+
+  .box_2 {
+    background-color: $white;
+    border-radius: 60px 35px 60px 35px;
+    padding: 30px 40px;
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+  }
+
+  .box_1 {
+    background-color: $white;
+    border-radius: 35px 60px 35px 60px;
+    padding: 30px 40px;
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+  }
+}
+
+.apply {
+  background-color: $lightRed;
+  padding: 50px 65px;
+  border-radius: 30px 50px 30px 50px;
+  gap: 65px;
+
+  .btn_box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .btn_apply {
+    background-color: $lightRed !important;
+    border: 1px solid $white !important;
+    border-radius: 8px !important;
+    box-shadow: none !important;
+    padding: 10px 30px;
+  }
+}
+
+.footer {
+  background-color: $darkGrey;
+  padding: 5% 0;
+
+  .find-blood {
+    border-bottom: 1px solid $underline;
+    padding-bottom: 6%;
+  }
+
+  .btn_footer {
+    background-color: $lightRed;
+    border-radius: 50px;
+    padding: 1px 55px !important;
+
+    &:hover {
+      background-color: $lightRed;
+    }
+  }
+}
+
+.side {
+  background-image: url("../assets/guest/login_side.jpg");
+  height: 100vh;
+  width: 100%;
+  background-size: cover;
+}
+
+.login {
+  background-color: #fafafa !important;
+
+  .login_back {
+    background-image: url("../assets/guest/login_side.svg");
+    height: 100vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 150px 50px 150px 50px;
+
+    .iten_text {
+      padding-top: 9%;
+
+      .logo {
+        max-width: 500px;
+        margin: auto;
+        margin-bottom: 10%;
+      }
+
+      .inner {
+        max-width: 500px;
+        margin: auto;
+
+        .side_btn {
+          background-color: transparent !important;
+          color: white !important;
+          border-color: white !important;
+          font-weight: 600;
+          text-transform: capitalize;
+          max-width: 200px;
+          margin-top: 26px;
+          border-radius: 10px !important;
+        }
+      }
+    }
+  }
+
+  .login_main {
+    height: 100vh;
+    background-color: #fafafa;
+    padding-top: 7%;
+
+    .back {
+      max-width: 380px;
+      margin: auto;
+    }
+
+    // background-image: url('../assets/guest/login_bg.svg');
+
+    .item {
+      margin-top: 10% !important;
+      max-width: 380px;
+      margin: auto;
+      box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+      background-color: $white;
+      border-radius: 20px;
+      padding: 3% 3.5%;
+    }
+  }
+}

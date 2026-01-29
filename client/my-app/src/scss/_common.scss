@@ -1,0 +1,450 @@
+.MuiTypography-root {
+  font-family: "Rubik", sans-serif !important;
+}
+
+.MuiOutlinedInput-root {
+  border-radius: 50px !important;
+  font-size: 14px !important;
+  font-family: "Rubik", sans-serif !important;
+  color: $placeholder !important;
+  background-color: $white !important;
+  // height: 0.9em !important;
+}
+
+.MuiOutlinedInput-input.MuiSelect-select {
+  min-height: 0.9em !important;
+  padding-top: 14px !important;
+  padding-bottom: 18px !important;
+}
+
+.MuiOutlinedInput-input {
+  height: 1em !important;
+}
+
+.MuiInputBase-input {
+  height: 1em !important;
+}
+
+.MuiSelect-select {
+  color: $placeholder !important;
+  // height: 0.9em !important;
+}
+
+.MuiAccordion-root {
+  box-shadow: none !important;
+}
+
+.MuiAccordionSummary-content {
+  margin: 20px 0px !important;
+}
+
+.MuiPopover-paper {
+  border-radius: 10px !important;
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 2px 8px !important;
+}
+
+.Mui-checked {
+  color: $lightRed !important;
+}
+
+.MuiButton-root {
+  &:hover {
+    // background-color: #A8174E !important;
+  }
+}
+
+.MuiMenuItem-root:hover {
+  background-color: #f7e9ec !important;
+  color: $lightRed;
+  border-radius: 6px !important;
+
+  &:hover {
+  }
+}
+
+.MuiPagination-ul {
+  li {
+    background-color: $white;
+    color: $black;
+    margin: 3px;
+    border-radius: 6px !important;
+    .Mui-selected {
+      min-width: 25px;
+      height: 28px;
+      background-color: $lightRed;
+      color: $white;
+      border-radius: 6px !important;
+    }
+
+    
+
+    .MuiPaginationItem-root {
+      padding: 0 !important;
+      margin: 0 !important;
+      min-width: 28px;
+      height: 28px;
+      font-weight: 600 !important;
+    }
+  }
+}
+
+.react-tel-input .form-control {
+  width: 100% !important;
+  border-radius: 50px !important;
+  font-size: 12px;
+  color: $placeholder !important;
+  height: 47px;
+  padding-left: 56px;
+}
+
+.react-tel-input .selected-flag {
+  width: 48px;
+  padding-left: 13px;
+}
+
+.react-tel-input .flag-dropdown.open .selected-flag {
+  background-color: #f5f5f5 !important;
+  border-radius: 50px 0px 0px 50px;
+}
+
+.react-tel-input .selected-flag:hover,
+.react-tel-input .selected-flag:focus {
+  background-color: #f5f5f5 !important;
+  border-radius: 50px 0px 0px 50px;
+}
+
+.react-tel-input .flag-dropdown {
+  border-radius: 50px 0px 0px 50px !important;
+}
+
+.font_f {
+  font-family: "Rubik", sans-serif !important;
+}
+
+.btn_standard {
+  background-color: $lightRed !important;
+  color: $white !important;
+  border-radius: 50px !important;
+  width: 100%;
+}
+
+.btn_outlined {
+  background-color: $white !important;
+  color: $lightRed !important;
+  border: 1px solid $lightRed !important;
+  border-radius: 50px !important;
+  width: 100%;
+}
+
+.text-dark {
+  color: $dark !important;
+}
+
+.text-white {
+  color: $white !important;
+}
+
+.text-redark {
+  color: $redDark !important;
+}
+
+.text_capitalize {
+  text-transform: capitalize !important;
+}
+
+.text-lightRed {
+  color: $lightRed !important;
+}
+
+.text-gray {
+  color: $textgray !important;
+}
+
+.text-black {
+  color: $black !important;
+}
+
+.text-center {
+  text-align: center !important;
+}
+
+.text-right {
+  text-align: right;
+}
+
+.align-center {
+  align-items: center !important;
+}
+
+.align-start {
+  align-items: start !important;
+}
+
+.vertical-center {
+  vertical-align: middle;
+}
+
+.text-left {
+  text-align: left;
+}
+
+.text_justify {
+  text-align: justify !important;
+}
+
+.bg_gray {
+  background-color: $lightGray !important;
+}
+
+.bg_white {
+  background-color: $white !important;
+}
+
+.line_base {
+  line-height: 1.2 !important;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: $redDark;
+}
+
+h1 {
+  font-size: 30px;
+}
+
+h2 {
+  font-size: 26px;
+}
+
+h3 {
+  font-size: 24px;
+}
+
+h4 {
+  font-size: 20px;
+}
+
+h5 {
+  font-size: 18px;
+}
+
+h6 {
+  font-size: 16px;
+}
+
+p {
+  font-size: 14px;
+}
+
+.font_marker {
+  font-family: "Permanent Marker", cursive !important;
+}
+
+.fs-8 {
+  font-size: 8px;
+}
+
+.fs-10 {
+  font-size: 10px !important;
+}
+
+.fs-12 {
+  font-size: 12px !important;
+}
+
+.fs-14 {
+  font-size: 14px !important;
+}
+
+.fs-16 {
+  font-size: 16px !important;
+}
+
+.fs-15 {
+  font-size: 15px !important;
+}
+
+.fs-18 {
+  font-size: 18px !important;
+}
+
+.fs-20 {
+  font-size: 20px !important;
+}
+
+.fs-22 {
+  font-size: 22px !important;
+}
+
+.fs-24 {
+  font-size: 24px !important;
+}
+
+.fs-30 {
+  font-size: 30px !important;
+}
+
+.fs-32 {
+  font-size: 32px !important;
+}
+
+.fs-48 {
+  font-size: 48px !important;
+}
+
+.fs-64 {
+  font-size: 64px !important;
+}
+
+.fs-36 {
+  font-size: 36px !important;
+}
+
+.fw-normal {
+  font-weight: normal !important;
+}
+
+.fw-4 {
+  font-weight: 400 !important;
+}
+
+.fw-5 {
+  font-weight: 500 !important;
+}
+
+.fw-6 {
+  font-weight: 600 !important;
+}
+
+.fw-7 {
+  font-weight: 700 !important;
+}
+
+.dflex {
+  display: flex !important;
+}
+
+.dblock {
+  display: block !important;
+}
+
+.d-none {
+  display: none !important;
+}
+
+.d-inlilne-block {
+  display: inline-block;
+}
+
+.align_center {
+  display: flex;
+  align-items: center !important;
+}
+
+.align_baseline {
+  display: flex;
+  align-items: baseline !important;
+}
+
+.align_start {
+  display: flex;
+  align-items: start;
+}
+
+.flex_centered_container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 90%;
+}
+
+.flex_column {
+  display: flex;
+  flex-direction: column !important;
+}
+
+.flex_row {
+  display: flex;
+  flex-direction: row !important;
+}
+
+.flex_space_between {
+  display: flex !important;
+  justify-content: space-between !important;
+}
+
+.flex_content_end {
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+}
+
+.flex_end {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.content_center {
+  display: flex !important;
+  justify-content: center !important;
+}
+
+.flex_grow_4 {
+  flex-grow: 4 !important;
+}
+
+.float-right {
+  float: right !important;
+}
+
+.ml-auto {
+  margin-left: auto;
+}
+
+.float-left {
+  float: left;
+}
+
+.size-cover {
+  background-size: cover !important;
+  background-position: center !important;
+  object-fit: cover;
+}
+
+.object-fit-cover {
+  object-fit: cover !important;
+}
+
+.c-pointer {
+  cursor: pointer !important;
+}
+
+.w-100 {
+  width: 100%;
+}
+
+.react-datepicker-wrapper {
+  width: 100%;
+}
+
+.alignCenter {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+  height: 100%;
+}
+
+.br-50 {
+  border-radius: 50px !important;
+}
+
+.br-10 {
+  border-radius: 10px !important;
+}
